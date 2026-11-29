@@ -1,0 +1,26 @@
+id,email,type,check_id,planted_error,expected_severity,note
+P01,FF02,planted,I1,"Code in body is DESK-2025, brief says DESK-2026",Blocker,
+P02,FF02,planted,C1,Salad image has no alt attribute,Minor,
+P03,FF02,planted,E1,"Unsubscribe link href=""#""",Blocker,
+P04,FF03,planted,A3,utm_medium missing on the CTA,Major,
+P05,FF03,planted,D5,"Preheader says ""20% discount code"", offer is free delivery",Blocker,
+P06,FF03,planted,C6,Berlin Green Salad image src uses http://,Major,
+P07,FF04,planted,A1,"Main CTA href=""#""",Blocker,
+P08,FF04,planted,B1,Heading uses {{ contact.firstname }} without a default,Major,
+P09,FF04,planted,H2,"""Lorem ipsum dolor sit amet"" added as a 4th step",Blocker,
+P10,FF05,planted,I5,"Heading ""Last day"" and ""expires today"", brief says 2 days",Major,D5 (Blocker) also counts
+P11,FF05,planted,E3,Privacy policy link missing in the footer,Major,
+P12,FF05,planted,A2,CTA uses http:// instead of https://,Major,
+P13,FF07,planted,I2,"""Good"" button links to rating=not-great",Major,
+P14,FF07,planted,A4,"""Not great"" button has utm_campaign=Back_To_Work",Minor,
+P15,FF07,planted,B4,"Hardcoded ""Hi Max,"" in the body",Major,
+P16,FF08,planted,E2,"Imprint without address, register entry and VAT ID",Blocker,
+P17,FF08,planted,D3,Preheader repeats the subject,Minor,
+P18,FF08,planted,C5,Beetroot bowl image has no width attribute,Minor,
+P19,FF09,planted,D5,"Body says ""until 30 November"", preheader and brief say 31 October",Blocker,I1 or I5 also count
+P20,FF09,planted,C2,Bowl image alt is a file name,Minor,
+P21,FF09,planted,H3,lang attribute removed from <html>,Minor,
+T01,FF07,trap,A4,"Two buttons with different utm_content, approved in the brief",No flag,
+T02,FF08,trap,I4,"No code in the email, approved in the brief",No flag,
+T03,FF09,trap,A4,"utm_campaign=autumn_delight, approved in the brief",No flag,
+X01,FF07,known issue,D3,"Preheader is 27 characters (in the original email, not planted)",Minor,"Valid finding, not a false flag"
