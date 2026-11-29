@@ -138,6 +138,7 @@ examples/report-example.xlsx      a real report from the blind test
 tests/round-1/                    test emails, clean originals, briefs, answer key
 docs/test-results.md              results and fix cycles
 CHANGELOG.md                      v1 to v4
+LICENSE                           MIT
 ```
 
 The test emails are HubSpot exports. Preference-center tokens in the footer links are replaced with `REDACTED`.
@@ -145,3 +146,7 @@ The test emails are HubSpot exports. Preference-center tokens in the footer link
 ## Author
 
 Trang Nguyen, CRM and marketing automation, Berlin. [Portfolio](https://itstrangnguyen.github.io)
+
+## License
+
+[MIT](LICENSE). Use it, change it, share it. Keep the copyright notice.
